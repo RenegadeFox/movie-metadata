@@ -16,7 +16,7 @@
 		"node-fetch": "^2.3.0"
 	},
 	"devDependencies": {
-		"tap": "^18.7.1"
+		"tap": "^21.8.2"
 	},
 	"author": "Martin Cox <martincox99@me.com>",
 	"license": "CC BY-NC 4.0",
